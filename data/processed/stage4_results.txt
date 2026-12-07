@@ -1,0 +1,25 @@
+数据来源：UCI 官方 ZIP（与论文表 1 按航次逐列核对）
+
+相同样本上的模型拟合
+ model  residual_deviance     AIC
+ Logit            18.0863 35.6465
+Probit            18.3113 35.8715
+两温度预测（个/航次，逐点 95% 均值区间）
+ model  temp_F   p_ring  mean_rings  lower95  upper95  outside
+ Logit      31 0.817774     4.90665 0.957609  5.94395     True
+ Logit      60 0.135745    0.814468 0.392305  1.56421    False
+Probit      31 0.696399     4.17839  0.72934  5.91559     True
+Probit      60 0.136675    0.820048 0.367016  1.55536    False
+期望受损圈数之差（Probit 减 Logit）
+ temp_F    Logit   Probit  Probit_minus_Logit
+     31  4.90665  4.17839           -0.728252
+     60 0.814468 0.820048          0.00557968
+
+压力层内可置换的信息
+ pressure_psi  flights  positive_flights  assignments  distinct_scores
+           50        6                 1            6                6
+          100        2                 0            1                1
+          200       15                 6        75075              150
+航次层面效应与精确检验
+ rings_per_10F_drop  HC3_lower95  HC3_upper95  total_assignments  right_tail  p_one_sided  two_tails  p_two_sided
+           0.480074    0.0930015     0.867146             450450        8326    0.0184837      12098    0.0268576

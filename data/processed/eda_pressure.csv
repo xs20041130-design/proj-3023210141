@@ -1,0 +1,4 @@
+pressure_psi,flights,positive_flights,damaged_rings,rings,min_temp_f,max_temp_f
+50,6,1,1,36,66,72
+100,2,0,0,12,70,73
+200,15,6,8,90,53,81

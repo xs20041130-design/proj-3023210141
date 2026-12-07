@@ -1,0 +1,31 @@
+# Python 虚拟环境与缓存
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# 本机编辑器、工作文件与可再生的执行副本
+.vscode/
+work/
+dist/
+stage5-source.tex
+*.executed.ipynb
+*.before-stage4.py
+*.tmp
+*.bak
+
+# XeLaTeX 中间文件
+*.aux
+*.bcf
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
