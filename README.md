@@ -1,11 +1,11 @@
 <!-- tju-stage5 -->
 # 发射温度与挑战者号主 O 形环热损伤
 
-天津大学《Introduction & Statistical Thinking》期末报告，方向 1（经典案例复现与拓展）。作者为谢珅，学号 3023210141。[GitHub 项目地址](https://github.com/xs20041130-design/3023210141-term-paper)
+天津大学《Introduction & Statistical Thinking》期末报告，方向 1（经典案例复现与拓展）。作者为谢珅，学号 3023210141。(https://github.com/xs20041130-design/3023210141-term-paper)
 
 ## 研究问题
 
-事故前的飞行记录能在多大程度上支持低温与主 O 形环热损伤相关？把模型从历史温度范围推到 31°F 时，结论对曲线形式有多敏感？本项目复现 Dalal、Fowlkes 和 Hoadley（1989）第 3 节的温度模型，复核第 5.2 节的工程风险推导，并比较链接函数、进行按压力分层的整航次置换检验。[原论文](https://doi.org/10.1080/01621459.1989.10478858)
+事故前的飞行记录能在多大程度上支持低温与主 O 形环热损伤相关？把模型从历史温度范围推到 31°F 时，结论对曲线形式有多敏感？本项目复现 Dalal、Fowlkes 和 Hoadley（1989）第 3 节的温度模型，复核第 5.2 节的工程风险推导，并比较链接函数、进行按压力分层的整航次置换检验。(https://doi.org/10.1080/01621459.1989.10478858)
 
 ## 已复核的本地结果
 
@@ -25,11 +25,11 @@
 
 ### 工程风险与未解释的差异
 
-原文第 5.2 节的结局是一次飞行中至少一个现场接头完全失效。仅烧蚀模型的压力系数在论文中为 0.0024/psi，本地为 0.00258459/psi，超出印刷舍入范围，差异来源尚未确定。在 200 psi 下，代入论文显示的系数可得到 31°F 和 60°F 的航次风险下界估计 0.131179 和 0.0185022。使用本地重估系数则为 0.131278 和 0.0189048。两条计算路径按原文精度均得到 0.13 和 0.019。这些下界估计依赖文献条件比例、次级密封圈的工程判断及接头独立性假设。[原文第 5.2 节](https://www.sfu.ca/~joanh/stat475-675/DalalEtAl_JASA1989.pdf#page=10)
+原文第 5.2 节的结局是一次飞行中至少一个现场接头完全失效。仅烧蚀模型的压力系数在论文中为 0.0024/psi，本地为 0.00258459/psi，超出印刷舍入范围，差异来源尚未确定。在 200 psi 下，代入论文显示的系数可得到 31°F 和 60°F 的航次风险下界估计 0.131179 和 0.0185022。使用本地重估系数则为 0.131278 和 0.0189048。两条计算路径按原文精度均得到 0.13 和 0.019。这些下界估计依赖文献条件比例、次级密封圈的工程判断及接头独立性假设。(https://www.sfu.ca/~joanh/stat475-675/DalalEtAl_JASA1989.pdf#page=10)
 
 ## 数据与软件
 
-原始 ZIP 随仓库提供。主分析采用烧蚀或窜漏的并集，工程推导中的烧蚀概率使用仅烧蚀文件。表 1 的独立转录用于逐航次核对及离线备用。原始数据及字段说明见 [数据说明](data/README.md) 和 [UCI 数据集](https://doi.org/10.24432/C5PW2T)。
+原始 ZIP 随仓库提供。主分析采用烧蚀或窜漏的并集，工程推导中的烧蚀概率使用仅烧蚀文件。表 1 的独立转录用于逐航次核对及离线备用。原始数据及字段说明见 (data/README.md) 和 (https://doi.org/10.24432/C5PW2T)。
 
 本次运行使用 Windows 11 x64、官方 CPython 3.13.17、NumPy 2.5.5、pandas 2.3.3、SciPy 1.18.1、statsmodels 0.14.6、matplotlib 3.11.2、ipykernel 7.4.0 和 nbconvert 7.17.2。依赖文件使用下限及兼容上限，并要求使用 wheel。参数 Bootstrap 重复 2,000 次、种子为 42。阶段 4 的置换检验使用完整分布。
 
@@ -78,7 +78,7 @@ Get-Content -LiteralPath .\data\processed\stage4_results.txt -Encoding utf8 -Raw
 | scripts/package_project.py | 核验真实输出，生成源文件清单、Git 文件列表及提交 ZIP |
 | report/main.tex | XeLaTeX + ctex 排版入口。正式稿完成后，同目录放置 3023210141-谢珅.pdf。 |
 
-从结果表开始阅读可打开 [原文与复现对照](data/processed/replication_comparison.csv)、[链接函数在两温度的预测](data/processed/stage4_link_targets.csv) 和 [精确置换结果](data/processed/stage4_permutation_result.csv)。
+从结果表开始阅读可打开 (data/processed/replication_comparison.csv)、(data/processed/stage4_link_targets.csv) 和 (data/processed/stage4_permutation_result.csv)。
 
 ## 打包
 
@@ -90,10 +90,10 @@ Get-Content -LiteralPath .\data\processed\stage4_results.txt -Encoding utf8 -Raw
 
 ## 引用与许可
 
-- Dalal, S. R., Fowlkes, E. B., & Hoadley, B. (1989). Risk analysis of the space shuttle: Pre-Challenger prediction of failure. *Journal of the American Statistical Association*, 84(408), 945–957. [论文 DOI](https://doi.org/10.1080/01621459.1989.10478858)
-- Draper, D. (1993). *Challenger USA Space Shuttle O-Ring* [Dataset]. UCI Machine Learning Repository. [数据 DOI](https://doi.org/10.24432/C5PW2T)
+- Dalal, S. R., Fowlkes, E. B., & Hoadley, B. (1989). Risk analysis of the space shuttle: Pre-Challenger prediction of failure. *Journal of the American Statistical Association*, 84(408), 945–957. (https://doi.org/10.1080/01621459.1989.10478858)
+- Draper, D. (1993). *Challenger USA Space Shuttle O-Ring* [Dataset]. UCI Machine Learning Repository. (https://doi.org/10.24432/C5PW2T)
 
-项目原创程序按 [MIT 许可](LICENSE) 发布。UCI 数据按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 署名再分发。论文表 1 的数据出处与转录口径列于 [数据说明](data/README.md)。
+项目原创程序按 [MIT 许可](LICENSE) 发布。UCI 数据按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 署名再分发。论文表 1 的数据出处与转录口径列于 (data/README.md)。
 
 ## 本地复现附记
 
