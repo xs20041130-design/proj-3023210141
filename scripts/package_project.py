@@ -1,5 +1,3 @@
-"""组装与核验课程项目。请在包含 notebooks/analysis.ipynb 的项目根目录运行。"""
-
 import argparse
 import base64
 import csv
